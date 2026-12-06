@@ -6,8 +6,15 @@
 <title>Jebriel Idwer — computer science, University of Windsor</title>
 <meta name="description" content="Jebriel Idwer. Computer science honours at the University of Windsor. Traffic signal optimization, computer vision, cross-platform apps, real-time audio.">
 <meta name="author" content="Jebriel Idwer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jebriel Idwer, computer science at the University of Windsor">
+<meta property="og:description" content="Projects in traffic signal optimization, computer vision, cross-platform apps and real-time audio. Graduating April 2027, looking for internships and new-grad roles.">
+<meta property="og:site_name" content="Jebriel Idwer">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jebriel Idwer, computer science at the University of Windsor">
+<meta name="twitter:description" content="Projects in traffic signal optimization, computer vision, cross-platform apps and real-time audio.">
 <meta name="theme-color" content="#19120D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2319120D'/%3E%3Cpath d='M6 13h16v6.5a6.5 6.5 0 0 1-6.5 6.5h-3A6.5 6.5 0 0 1 6 19.5z' fill='%23F1E4CF'/%3E%3Cpath d='M22 15h2.2a3.2 3.2 0 0 1 0 6.4H22' fill='none' stroke='%23F1E4CF' stroke-width='2'/%3E%3Cpath d='M11.5 4.5c-1.6 2.1 1.6 3.3 0 5.4M16.5 4.5c-1.6 2.1 1.6 3.3 0 5.4' fill='none' stroke='%23DDA15E' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23FF5F6B'/%3E%3Cstop offset='.55' stop-color='%23E8325E'/%3E%3Cstop offset='1' stop-color='%237A30B4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2319120D'/%3E%3Ccircle cx='16' cy='17' r='10' fill='url%28%23g%29'/%3E%3Crect x='4' y='18.6' width='24' height='1.3' fill='%2319120D'/%3E%3Crect x='4' y='21.4' width='24' height='1.9' fill='%2319120D'/%3E%3Crect x='3' y='24.4' width='26' height='4.6' fill='%2319120D'/%3E%3Crect x='3' y='24' width='26' height='1' fill='%23FF8FB0'/%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +24,7 @@
 
 <style>
 @property --accent{syntax:'<color>';inherits:true;initial-value:#DDA15E}
-@property --accent2{syntax:'<color>';inherits:true;initial-value:#F0CF94}
+@property --accent2{syntax:'<color>';inherits:true;initial-value:#F2939A}
 
 /* espresso bar after dark: roast-brown room, crema type, caramel lamplight */
 :root{
@@ -31,7 +38,7 @@
   --dim:#C7B196;       /* latte */
   --faint:#9C8670;     /* oat */
   --accent:#DDA15E;    /* caramel */
-  --accent2:#F0CF94;
+  --accent2:#F2939A;
   --glow:rgba(221,161,94,.15);
   --shift:0;
   --sans:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
@@ -60,7 +67,7 @@ a{color:inherit;text-decoration:none}
     radial-gradient(70% 48% at 70% -6%, var(--glow), transparent 70%),
     radial-gradient(60% 40% at 8% 105%, rgba(150,90,50,.10), transparent 70%);
   transition:background 1.1s ease}
-.grain{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+.grain{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.014;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .75 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .vignette{position:fixed;inset:0;z-index:0;pointer-events:none;
   background:radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(8,5,3,.55) 100%)}
@@ -174,8 +181,8 @@ section{padding:5rem 0 0}
 /* ---------- cover ---------- */
 .cover{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden}
 #cover{position:absolute;inset:0;width:100%;height:100%;display:block;filter:saturate(1.15)}
-.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;pointer-events:none;
-  background:linear-gradient(180deg,transparent,var(--void))}
+.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:32%;pointer-events:none;
+  background:linear-gradient(180deg,rgba(25,18,13,0) 0%,rgba(38,14,32,.45) 38%,rgba(25,18,13,.86) 74%,var(--void) 100%)}
 .cover-in{position:relative;z-index:1;width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(1.3rem,4vw,2.75rem)}
 .cover .eyebrow{margin:0 0 1.2rem;font-family:var(--sans);font-size:.98rem;font-weight:500;color:var(--dim)}
 .cover h1{margin:0;font-size:clamp(3.4rem,13vw,9.4rem);font-weight:500;line-height:.86;letter-spacing:-.035em;
@@ -187,6 +194,7 @@ section{padding:5rem 0 0}
 }
 .cover .tag{margin:1.6rem 0 0;font-size:clamp(1.12rem,2vw,1.38rem);line-height:1.5;color:var(--text);max-width:34ch}
 .cover .avail2{margin:.8rem 0 0;font-family:var(--sans);font-size:.95rem;color:var(--dim)}
+@media (max-width:719px){.cover .avail2{color:var(--text)}}
 .cover .enter{display:inline-block;margin:2.2rem 0 0;font-family:var(--sans);font-size:.98rem;font-weight:600;
   color:var(--void);background:var(--cvA,#FF8E8E);border-radius:999px;padding:.75rem 1.35rem;
   box-shadow:0 0 22px rgba(255,90,130,.45),0 0 60px -6px rgba(170,70,230,.45);transition:transform .2s ease,background-color .4s ease}
@@ -235,7 +243,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
 <div class="vignette" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
-<a class="skip" href="#work">Skip to the work</a>
+<a class="skip" href="#projects">Skip to projects</a>
 
 <section class="cover" id="cover-sec">
   <canvas id="cover" data-vis="cover" role="img" aria-label="Animated retro sunset: a striped sun setting behind low hills over a glowing grid that rolls toward you."></canvas>
@@ -244,13 +252,13 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
     <h1 id="mark">Jebriel Idwer</h1>
     <p class="tag">Hi, I'm Jebriel. I build things and then find out if they're doing the job. Mostly JS/TS and Python.</p>
     <p class="avail2">Graduating April 2027. Looking for internships and new-grad roles.</p>
-    <a class="enter" href="#work">Have a look</a>
+    <a class="enter" href="#projects">Have a look</a>
   </div>
   <p class="cue">Scroll<span></span></p>
 </section>
 
 <nav class="mnav" aria-label="Sections">
-  <a href="#work">Work</a>
+  <a href="#projects">Projects</a>
   <a href="#client">Client</a>
   <a href="#toolkit">Toolkit</a>
   <a href="#education">Education</a>
@@ -263,7 +271,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
     <a class="sig" href="#cover-sec">Jebriel Idwer</a>
     <nav aria-label="Sections">
       <ul class="nav">
-        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#client">Client work</a></li>
         <li><a href="#toolkit">Toolkit</a></li>
         <li><a href="#education">Education</a></li>
@@ -275,8 +283,8 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
   <main class="main">
 
 
-    <section id="work">
-      <div class="head anim"><h2>Work</h2><span class="rule"></span></div>
+    <section id="projects">
+      <div class="head anim"><h2>Projects</h2><span class="rule"></span></div>
 
       <div class="work">
 
@@ -350,11 +358,11 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
             <p class="yr">2026</p>
           </div>
           <div class="panels"><figure class="panel"><canvas data-vis="habit" role="img" aria-label="Animation of the One Day compound table filling in a week of habit checks."></canvas></figure></div>
-          <p class="d">Most habit apps punish you for missing a day. This one shows a 365-day map slowly filling in, sets goals by the week, and marks the 66-day mark where Lally's research says the habit stops costing you effort. One React Native codebase runs as a web app and as a Windows build through Electron, and guest mode lets you use all of it before making an account.</p>
+          <p class="d">Most habit apps punish you for missing a day. This one shows a 365-day map slowly filling in, sets goals by the week, and marks day 66, the median time it took people in Lally's study for a habit to become automatic. One React Native codebase runs as a web app and as a Windows build through Electron, and guest mode lets you use all of it before making an account.</p>
           <p class="d">I didn't want people's habit data sitting in plaintext on a server I control. A Supabase Edge Function checks your token and derives a per-user key with HKDF, then the app encrypts with AES-256-GCM before anything syncs, so the database only ever holds ciphertext. The charts are all drawn by hand, no library.</p>
           <ul class="stats">
             <li><b data-count="365" data-dec="0">365</b><span>day map, drawn without a charting library</span></li>
-            <li><b data-count="66" data-dec="0">66</b><span>days to formed, per Lally's research</span></li>
+            <li><b data-count="66" data-dec="0">66</b><span>days, the median time to automatic in Lally's study</span></li>
             <li><b data-count="256" data-dec="0">256</b><span>bit AES-GCM, applied before anything syncs</span></li>
           </ul>
           <div class="foot">
@@ -438,7 +446,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
         <dt>Languages</dt><dd>Python, JS/TS, SQL, C/C++, Java</dd>
         <dt>Web and mobile</dt><dd>React, React Native, Next.js, Node.js, Flask, Expo, Electron, Tailwind</dd>
         <dt>Data and ML</dt><dd>PyTorch, YOLOv8, OpenCV, CUDA, PyGAD, Streamlit</dd>
-        <dt>Backend and data</dt><dd>PostgreSQL, MySQL, Supabase, Google OAuth</dd>
+        <dt>Backend and databases</dt><dd>PostgreSQL, MySQL, Supabase, Google OAuth</dd>
         <dt>Tools</dt><dd>Git, Linux, Android Studio, Vercel, Cloudflare Pages, GitHub Pages</dd>
       </dl>
     </section>
@@ -446,7 +454,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
     <section id="education" data-tint="vision">
       <div class="head anim"><h2>Education</h2><span class="rule"></span></div>
       <div class="edu">
-        <p class="d">B.C.S. Computer Science Honours & Math Minor courseload</p>
+        <p class="d">B.C.S. Honours Computer Science</p>
         <p class="m">University of Windsor, September 2022 to April 2027</p>
         <p class="c">Algorithms, data structures, object-oriented programming in C++, databases, big data analytics, software engineering, computer graphics + more</p>
       </div>
@@ -522,7 +530,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
 
   /* ---------- accent + glow per section ---------- */
   var ACC = { traffic: '#DDA15E', vision: '#A9BE7B', habit: '#C98BA0', pitch: '#E9C46A', client: '#CF6F7E' };
-  var ACC2 = { traffic: '#F0CF94', vision: '#D6DFA0', habit: '#EDC0B0', pitch: '#F5E2A8', client: '#EFB09A' };
+  var ACC2 = { traffic: '#F2939A', vision: '#D6DFA0', habit: '#EDC0B0', pitch: '#F5E2A8', client: '#EFB09A' };
   /* desktop sidebar list and mobile pill bar share the same hrefs, so match by
      href rather than array position — indexOf only ever finds the first hit */
   var links = [].slice.call(document.querySelectorAll('.nav a, .mnav a'));
@@ -555,7 +563,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
         var c = ACC[key] || '#DDA15E';
         var r = hex(c);
         root.style.setProperty('--accent', c);
-        root.style.setProperty('--accent2', ACC2[key] || '#F0CF94');
+        root.style.setProperty('--accent2', ACC2[key] || '#F2939A');
         root.style.setProperty('--glow', 'rgba(' + r[0] + ',' + r[1] + ',' + r[2] + ',.15)');
       });
     }, { rootMargin: '-30% 0px -45% 0px' });
@@ -1149,6 +1157,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
           cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high';
           B[d[0]] = { c: cnv, x: cx, w: cnv.width, h: cnv.height };
         });
+        B.fresh = true;
         lastVar = -1;
       },
 
@@ -1240,7 +1249,7 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
         to(d4, d4, 'multiply', 1);
         to(d8, d4, 'copy', 1);
         to(d16, d8, 'copy', 1);
-        to(ec, d16, 'source-over', .4);
+        if (B.fresh) { to(ec, d16, 'copy', 1); B.fresh = false; } else to(ec, d16, 'source-over', .4);
         to(u8, ec, 'copy', 1);
         to(u4, d8, 'copy', .5);
         to(u4, u8, 'lighter', .9);
@@ -1408,20 +1417,33 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
      the page keeps gliding and slows down. A real drag never counts as a click. */
   (function () {
     var SKIP = 'button, input, textarea, select, label, [contenteditable], .mnav';
+    /* true when the pointer is over an actual run of text, so selecting still works there */
+    function onText(x, y) {
+      var node = null;
+      if (document.caretPositionFromPoint) { var cp = document.caretPositionFromPoint(x, y); if (cp) node = cp.offsetNode; }
+      else if (document.caretRangeFromPoint) { var cr = document.caretRangeFromPoint(x, y); if (cr) node = cr.startContainer; }
+      if (!node || node.nodeType !== 3 || !node.nodeValue.trim()) return false;
+      var rg = document.createRange(); rg.selectNodeContents(node);
+      var rs = rg.getClientRects();
+      for (var i = 0; i < rs.length; i++) { var q = rs[i]; if (x >= q.left - 2 && x <= q.right + 2 && y >= q.top - 1 && y <= q.bottom + 1) return true; }
+      return false;
+    }
     var down = false, dragging = false, sy0 = 0, y0 = 0, lastY = 0, lastT = 0, vel = 0, glide = null, swallow = false;
     function now() { return performance.now(); }
-    function scrollToY(y) { window.scrollTo({ top: y, behavior: 'instant' }); }
-    function stopGlide() { if (glide) { cancelAnimationFrame(glide); glide = null; } }
+    /* pause the page's smooth scrolling while we move it by hand, so every step lands at once */
+    function hand(on) { root.style.scrollBehavior = on ? 'auto' : ''; }
+    function scrollToY(y) { window.scrollTo(0, y); }
+    function stopGlide() { if (glide) { cancelAnimationFrame(glide); glide = null; hand(false); } }
     window.addEventListener('pointerdown', function (e) {
       stopGlide();
-      if (e.pointerType !== 'mouse' || e.button !== 0 || (e.target.closest && e.target.closest(SKIP))) return;
+      if (e.pointerType !== 'mouse' || e.button !== 0 || (e.target.closest && e.target.closest(SKIP)) || onText(e.clientX, e.clientY)) return;
       down = true; dragging = false; y0 = lastY = e.clientY; sy0 = window.pageYOffset; lastT = now(); vel = 0;
     });
     window.addEventListener('pointermove', function (e) {
       if (!down) return;
       if (!dragging) {
         if (Math.abs(e.clientY - y0) < 5) return;
-        dragging = true; root.classList.add('dragging');
+        dragging = true; root.classList.add('dragging'); hand(true);
         var sel = window.getSelection && window.getSelection(); if (sel && sel.removeAllRanges) sel.removeAllRanges();
       }
       var t = now(), dt = Math.max(1, t - lastT);
@@ -1436,13 +1458,14 @@ html.dragging,html.dragging *{cursor:grabbing!important;-webkit-user-select:none
       if (!dragging) return;
       dragging = false; swallow = true; root.classList.remove('dragging');
       setTimeout(function () { swallow = false; }, 0);
-      if (reduce || now() - lastT > 90 || Math.abs(vel) < .05) return;
+      if (reduce || now() - lastT > 90 || Math.abs(vel) < .05) { hand(false); return; }
       var prev = now();
       (function step(t) {
         var dt = Math.min(40, t - prev); prev = t;
         vel *= Math.pow(.95, dt / 16.7);
         scrollToY(window.pageYOffset + vel * dt);
         glide = Math.abs(vel) > .02 ? requestAnimationFrame(step) : null;
+        if (!glide) hand(false);
       })(prev);
     }
     window.addEventListener('pointerup', end);
